@@ -12,10 +12,10 @@
   "author": "acidnyan",
   "license": "MIT",
   "dependencies": {
-    "@walletconnect/ethereum-provider": "^2.16.1",
-    "ethers": "^6.16.0"
+    "@walletconnect/ethereum-provider": "^2.26.2",
+    "ethers": "^6.18.0"
   },
   "devDependencies": {
-    "vite": "^8.3.1"
+    "vite": "^8.4.6"
   }
 }
